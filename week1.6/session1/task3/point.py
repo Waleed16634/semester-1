@@ -15,6 +15,8 @@ class Point:
         self.set_x(x)
         self.set_y(y)
 
+    # For every function within a class we have to always use self
+    
     def set_x(self, x):
         """
         Sets the x coordinate of this point.
